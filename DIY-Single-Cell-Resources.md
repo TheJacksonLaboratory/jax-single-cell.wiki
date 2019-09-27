@@ -10,6 +10,8 @@ This page contains a list of the most comprehensive external resources on single
 
 ### scATAC-seq
 
+-   [cicero](https://cole-trapnell-lab.github.io/cicero-release/) (R)
+
 -   [epiScanpy](https://github.com/colomemaria/epiScanpy) (Python)
 
 
